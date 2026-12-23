@@ -7,8 +7,8 @@ int main()
     printf("Give the array's size \n");
     scanf("%d",&n);
     int T[n];
-     for (i = 0; i < n; i++) 
-     {
+    for (i = 0; i < n; i++) 
+    {
         printf("Give me element %d:\n", i + 1);
         scanf("%d", &T[i]);
     }
