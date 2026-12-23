@@ -9,7 +9,7 @@ int main()
     int T[n];
     for (i = 0; i < n; i++) 
     {
-        printf("Give me element %d:\n", i + 1);
+        printf("Give me the elements %d:\n", i + 1);
         scanf("%d", &T[i]);
     }
     max = T[0];
@@ -20,5 +20,5 @@ int main()
             max = T[i];
         }
     }
-    printf("The max of all elements of the array is:%d\n",max);
+    printf("The max of the all elements of the array is:%d\n",max);
 }
